@@ -1,1 +1,3 @@
-Welcome to the Flatcar wiki!
+Welcome to the Flatcar Github wiki!
+
+Let's add a new line to figure out whether we can collaborate!
